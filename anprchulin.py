@@ -16,7 +16,7 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-# Create table if not exists
+# Create table if not existss
 #mycursor.execute("CREATE TABLE IF NOT EXISTS plates (id INT AUTO_INCREMENT PRIMARY KEY, date_time DATETIME, number_plate VARCHAR(255))")
 
 cap = cv2.VideoCapture(0)  # 0 indicates default camera
